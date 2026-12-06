@@ -1,0 +1,30 @@
+# Tokyo Night (Night) colors
+background-color=#1a1b26
+text-color=#a9b1d6
+border-color=#7aa2f7
+progress-color=over #7aa2f7
+
+# Layout and behavior
+font=JetBrainsMono Nerd Font 10
+width=350
+height=120
+margin=12
+padding=12
+border-size=2
+border-radius=8
+default-timeout=5000
+max-visible=5
+sort=-time
+layer=overlay
+
+[urgency=low]
+border-color=#414868
+
+[urgency=normal]
+border-color=#7aa2f7
+
+[urgency=high]
+border-color=#f7768e
+text-color=#c0caf5
+default-timeout=0
+

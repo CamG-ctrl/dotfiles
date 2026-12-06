@@ -1,0 +1,22 @@
+# If not running interactively, don't do anything
+[[ $- != *i* ]] && return
+# pathvariables
+export PATH="$HOME/.local/bin:$PATH"
+
+# aliases
+## pacman
+alias install='sudo pacman -S'
+alias update='sudo pacman -Syu'
+alias remove='sudo pacman -Rns'
+## files
+alias ls='eza --color=always --icons=auto'
+alias tree='eza -T --color=always --icons=auto'
+alias ll='eza -l --color=always --icons=auto'
+alias la='eza -la --color=always --icons=auto'
+alias lg='lazygit'
+alias grep='grep --color=auto'
+
+# oh-my-posh
+eval "$(oh-my-posh init bash --config ~/tokyonight_storm.omp.json)"
+# fastfetch
+fastfetch
